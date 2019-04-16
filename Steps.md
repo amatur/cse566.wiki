@@ -31,4 +31,10 @@ cmake -DCMAKE_C_COMPILER=/opt/rh/devtoolset-7/root/usr/bin/gcc -DCMAKE_CXX_COMPI
 
 `tar -xzvf *.tgz`
 
+
+Run  
+```
+./bcalm -in  list_reads  -kmer-size 21 -abundance-min 2
+```
+
   
