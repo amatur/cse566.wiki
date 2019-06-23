@@ -1,0 +1,1 @@
+`cat list_reads.unitigs.fa | sed '/^>/d' > bcalm.fa`
